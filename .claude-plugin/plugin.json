@@ -1,0 +1,9 @@
+{
+  "name": "juice-it",
+  "description": "Adds game feel to web games, UI and code animations: 15 techniques with starting values and an on/off comparison.",
+  "version": "1.0.0",
+  "author": { "name": "clancy", "url": "https://github.com/theclancyjack" },
+  "homepage": "https://github.com/theclancyjack/juice-it",
+  "license": "MIT",
+  "keywords": ["game-feel", "juice", "animation", "ui", "polish"]
+}

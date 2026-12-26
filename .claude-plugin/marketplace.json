@@ -1,0 +1,8 @@
+{
+  "name": "juice-it",
+  "description": "Game feel for web games, UI and code animations",
+  "owner": { "name": "clancy", "url": "https://github.com/theclancyjack" },
+  "plugins": [
+    { "name": "juice-it", "source": "./", "description": "Adds game feel to web games, UI and code animations: 15 techniques with starting values and an on/off comparison." }
+  ]
+}
